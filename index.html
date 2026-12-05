@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberResearchLab | Cybersecurity Research</title>
+
+<style>
+:root {
+    color-scheme: dark;
+    --background: #0d1117;
+    --panel: #161b22;
+    --border: #30363d;
+    --accent: #58a6ff;
+    --text: #e6edf3;
+    --muted: #9da7b3;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: system-ui, Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    border-bottom: 1px solid var(--border);
+    padding: 24px 6%;
+}
+
+.logo {
+    color: var(--accent);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 12px;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+nav a { color: var(--text); }
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+.hero {
+    padding: 55px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+h2 { color: var(--accent); }
+
+p { color: var(--muted); }
+
+section { margin-bottom: 48px; }
+
+.article {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+}
+
+.article h3 {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.tag {
+    background: #1c2d41;
+    color: #79c0ff;
+    padding: 4px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.status {
+    color: #d29922;
+    font-size: 14px;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 24px;
+    color: var(--muted);
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CyberResearchLab</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#research">Research</a>
+        <a href="#labs">Hands-on Labs</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/cyberresearchlab">GitHub</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div style="color: #58a6ff;">
+        INDEPENDENT CYBERSECURITY RESEARCH
+    </div>
+    <h1>Exploring the Frontiers of Cybersecurity.</h1>
+    <p>
+        Independent research. Hands-on experimentation.
+        Evidence-driven findings.
+    </p>
+    <p>
+        Exploring AI security, offensive security,
+        vulnerability management, and emerging
+        cybersecurity technologies through practical research.
+    </p>
+</section>
+
+<section id="research">
+    <h2>Latest Research</h2>
+
+    <article class="article">
+        <span class="status">Coming Soon</span>
+
+        <h3>AI Pentesting Under $1:
+        Strix vs HexStrikeAI vs Burp Professional</h3>
+
+        <p>
+            An enterprise lab benchmark comparing
+            AI-assisted penetration testing with
+            conventional automated security testing.
+        </p>
+
+        <p>
+            Evaluating vulnerability discovery,
+            evidence quality, execution time,
+            and measured API costs in an isolated
+            VMware environment.
+        </p>
+
+        <div class="tags">
+            <span class="tag">AI Security</span>
+            <span class="tag">Pentesting</span>
+            <span class="tag">Active Directory</span>
+            <span class="tag">Benchmark</span>
+        </div>
+    </article>
+</section>
+
+<section id="labs">
+    <h2>Hands-on Labs</h2>
+    <p>
+        Practical experiments covering web application
+        security, Active Directory, AI-powered security
+        tools, and vulnerability assessment.
+    </p>
+    <p>More lab write-ups coming soon.</p>
+</section>
+
+<section id="about">
+    <h2>About CyberResearchLab</h2>
+    <p>
+        A platform dedicated to practical cybersecurity
+        research, security experimentation, and
+        evidence-based technical analysis.
+    </p>
+    <p>
+        All security experiments are conducted in
+        controlled, authorized environments for
+        educational and research purposes.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    &copy; 2026 CyberResearchLab |
+    Independent Cybersecurity Research
+</footer>
+
+</body>
+</html>
